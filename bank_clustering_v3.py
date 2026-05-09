@@ -1,5 +1,5 @@
 # ╔══════════════════════════════════════════════════════════════════════════════╗
-# ║   SEGMENTACJA CHURNERÓW                                                  ║
+# ║   PROJEKT: SEGMENTACJA CHURNERÓW                                                  ║
 # ║   Pytanie biznesowe: "Jakie TYPY klientów odchodzą i dlaczego?"             ║
 # ║   Środowisko: Jupyter Notebook  |  Python 3.10+                             ║
 # ╚══════════════════════════════════════════════════════════════════════════════╝
