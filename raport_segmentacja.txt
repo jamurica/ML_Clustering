@@ -1,0 +1,42 @@
+
+╔══════════════════════════════════════════════════════════════════════╗
+║     RAPORT BIZNESOWY – SEGMENTACJA KLIENTÓW BANKU                  ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  Metoda końcowa : K-Means                   Silhouette: 0.3074  ║
+║  Liczba klastrów: 4                                                    ║
+║  Łączna próba   : 10,000 klientów                                   ║
+║  Churn portfela : 20.4%                                            ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  Klaster 0 │ Zaangażowani Wieloproduktowi │ n= 3439 │ Churn= 16.2%  ║
+║  Klaster 1 │ Dojrzali Ryzykowni           │ n= 3614 │ Churn= 32.2%  ║
+║  Klaster 2 │ Młodzi Lojalni               │ n= 2716 │ Churn=  9.3%  ║
+║  Klaster 3 │ Zamożni Oszczędzający        │ n=  231 │ Churn= 26.0%  ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  ⚠️  KLASTER NAJWYŻSZEGO RYZYKA: Klaster 1 (Dojrzali Ryzykowni) 
+║     Churn Rate: 32.2% | Działania priorytetowe:                  
+║     1. Natychmiastowa kampania retencyjna (oferty personalizowane) 
+║     2. Dedykowany opiekun klienta dla top segmentu               
+║     3. Analiza przyczyn odejść – ankiety + analiza transakcyjna  
+╠══════════════════════════════════════════════════════════════════════╣
+║  KLUCZOWE WNIOSKI ANALITYCZNE:                                     ║
+║  • Optymalne klastrowanie uzyskano na 4 cechach ciągłych.          ║
+║  • Klienci zakwalifikowani jako "Dojrzali Ryzykowni"               
+║    generują największe ryzyko ucieczki do konkurencji.             ║
+║  • Młodzi i lojalni klienci mają najniższy poziom rezygnacji.      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+
+SZCZEGÓŁOWY PROFIL KLASTRÓW (ŚREDNIE WARTOŚCI CECH):
+         CreditScore     Age  Tenure     Balance  NumOfProducts  HasCrCard  IsActiveMember  EstimatedSalary  Balance_to_Salary_Ratio  Tenure_to_Age_Ratio  Is_Zero_Balance  Exited  Liczebność
+Klaster                                                                                                                                                                                       
+0            652.034  41.141   3.999   55194.212          2.107      0.706           0.539       101810.815                    0.874                0.097            0.538   0.163        3439
+1            649.146  42.731   4.036   97111.908          1.000      0.700           0.507       102445.953                    1.645                0.094            0.186   0.322        3614
+2            650.246  31.028   7.611   71916.422          1.522      0.719           0.496       102943.858                    1.168                0.248            0.404   0.093        2716
+3            653.078  39.108   4.835  124495.940          1.329      0.619           0.506         4068.444                   28.279                0.130            0.000   0.260         231
+
+ANALIZA CHURNU W KLASTRACH:
+ Klaster  Liczebnosc  Liczba_odejsc  Churn_Rate  Churn_Rate_%  Udział_w_portfelu_%
+       0        3439            559    0.162547         16.25                 34.4
+       1        3614           1165    0.322357         32.24                 36.1
+       2        2716            253    0.093152          9.32                 27.2
+       3         231             60    0.259740         25.97                  2.3
