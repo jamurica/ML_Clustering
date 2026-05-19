@@ -4,6 +4,7 @@
 This project applies unsupervised machine learning to segment bank customers into homogeneous profiles. The primary goal is to understand customer behavior and identify specific segments with the highest risk of churn (leaving the bank) to optimize retention campaigns.
 
 ## The Data
+Source: Kaggle - https://www.kaggle.com/datasets/santoshd3/bank-customers
 The dataset consists of **10,000 bank customers** with an overall churn rate of 20.4%. 
 * **Features used:** Age, Tenure, Balance, Number of Products, Estimated Salary, etc.
 * **Target Variable:** The `Exited` variable (churn indicator) was explicitly excluded from the clustering process. It is used purely for post-hoc business analysis to calculate churn risk per segment.
